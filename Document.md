@@ -27,8 +27,6 @@
 
 ### Auto link title (Paste URL)
 
-![image](https://user-images.githubusercontent.com/111847207/229340766-02df5320-a37a-4a34-8aa7-bc1b22d700d0.gif)
-
 - [Problem] Existing auto plugins do unnecessary conversions. / Garbled characters occur.
 
 - [Solution] Confirm to user in dialog / anti-garbled Japanese website : 日本語ウェブサイトの文字化け対策済み
@@ -36,8 +34,6 @@
 - [Usage] Paste URL, then to bring up a dialog. Possible to edit the title.
 
 ### Add completed property to DONE task (Mark task as `DONE`)
-
-![image](https://user-images.githubusercontent.com/111847207/229385006-08d16d36-a8d9-4b24-87d9-ed0c2474da00.gif)
 
 - [Problem] Logseq does not record the DONE date.
 
