@@ -55,12 +55,6 @@
 
 #### `🎨 add Project`
 
-<details><summary>Demo</summary>
-  
-![Animation6w22](https://user-images.githubusercontent.com/111847207/226155740-02c6bc12-2930-4409-9acd-d3dc7f899514.gif)
-
-</details>
-
 #### `🏠 add Area of responsibility`
 
 #### `🌍 add Resource`
