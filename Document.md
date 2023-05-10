@@ -1,15 +1,15 @@
 ## Table of Features
 
 - Confirmation dialogue
-    1. [Auto link title (Paste URL)](#auto-link-title-paste-url)
-    1. [Add completed property to DONE task (Mark task as DONE)](#add-completed-property-to-done-task-mark-task-as-done)
-- Block Context menu
+    1. [Automatic link title feature (Paste URL)](#automatic-link-title-feature-paste-url)
+    1. [Add completed property to the DONE task (Mark task as DONE)](#add-completed-property-to-the-done-task-mark-task-as-done)
+- Block Context menu option
     1. For repeat-task
         1. `repeat-task as LATER`
-    1. For Outliner
+    1. For Outlines
         1. `Copy block reference and embed`
         1. `Make to next line blank`
-- Page Context menu
+- Page Context menu option
     1. [For PARA method pages. Quickly add to page-tags](#for-para-method-pages-quickly-add-to-page-tags)
         1. `add Project`
         1. `add Area of responsibility`
@@ -20,22 +20,22 @@
     1. [Quickly create a page](#quickly-create-a-page)
         1. `create New Project`
         1. `create child page (for hierarchy)`
-- [Slash command](#slash-command)
+- [Slash command option](#slash-command-option)
     1. `create pdf link (online)`
-- [Command Pallet](#command-pallet)
+- [Command Pallet option](#command-pallet-option)
     1. `select blocks to calculate`
 
 ## Confirmation dialogue
 
-### Auto link title (Paste URL)
+### Automatic link title feature (Paste URL)
 
 - Existing auto plugins often perform unnecessary conversions and may result in garbled characters. To address this issue, our solution is to confirm with the user through a dialog before making any changes. To use this feature, simply paste the URL and a dialog will appear, allowing you to edit the title if necessary.
 
-### Add completed property to DONE task (Mark task as `DONE`)
+### Add completed property to the DONE task (Mark task as `DONE`)
 
 - Logseq has a problem where it does not record the DONE date. To address this issue, a solution is to add a completed property to the block after the task is completed. To use this solution, simply click on the dialog box that appears after completing a task, which will prompt you to add a completed property. You can edit the date if necessary. The completed property date will act as a link, allowing you to view completed tasks in the Journal Linked References.
 
-## Block context menu (Right click on bullet)
+## Block context menu option (Right click on bullet)
 
 ### `repeat-task as LATER`
 
@@ -49,7 +49,7 @@
 
 - When working with blocks that contain content, line breaks can often be a source of annoyance. Fortunately, there is a solution! Simply select the block in question from the context menu, and then proceed to work as needed. To do this, open the context menu located at the bullet for the block above. This will allow you to create a line break without disrupting the overall outline of the content.
 
-## Page context menu (Right click on page title)
+## Page context menu option (Right click on page title)
 
 ### For PARA method pages. Quickly add to page-tags
 
@@ -71,13 +71,13 @@
 
 #### `🧒 create child page (for hierarchy)`
 
-## Slash command
+## Slash command option
 
 ### `create pdf link (online)`
 
 - Create a Markdown link for online PDF
 
-## Command Pallet
+## Command Pallet option
 
 ### `select blocks to calculate`
 
