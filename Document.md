@@ -29,53 +29,25 @@
 
 ### Auto link title (Paste URL)
 
-- [Problem] Existing auto plugins do unnecessary conversions. / Garbled characters occur.
-
-- [Solution] Confirm to user in dialog / anti-garbled Japanese website : 日本語ウェブサイトの文字化け対策済み
-
-- [Usage] Paste URL, then to bring up a dialog. Possible to edit the title.
+- Existing auto plugins often perform unnecessary conversions and may result in garbled characters. To address this issue, our solution is to confirm with the user through a dialog before making any changes. To use this feature, simply paste the URL and a dialog will appear, allowing you to edit the title if necessary.
 
 ### Add completed property to DONE task (Mark task as `DONE`)
 
-- [Problem] Logseq does not record the DONE date.
-
-- [Solution] After the task DONE, add completed property to the block.
-
-- [Usage] After DONE a task, a dialog will appear asking to add a completed property. Possible to edit the date.
-
-- [Result] The date contained in the completed property acts as a link. View completed tasks in Journal Linked References.
+- Logseq has a problem where it does not record the DONE date. To address this issue, a solution is to add a completed property to the block after the task is completed. To use this solution, simply click on the dialog box that appears after completing a task, which will prompt you to add a completed property. You can edit the date if necessary. The completed property date will act as a link, allowing you to view completed tasks in the Journal Linked References.
 
 ## Block context menu (Right click on bullet)
 
 ### `repeat-task as LATER`
 
-- [Problem] Repeat task is for a notification. Not for journaling.
-
-- [Solution] To place in the journal as a LATER task and block reference. For marking `DONE`.
-
-- [Usage] A block open into right sidebar. Drag that bullet and place it in the journal. After executing the task, click the repeat-task checkbox first, then the LATER task checkbox.
-
-- [Result] Keep repeat task as a record in journals.
+- Repeating tasks are meant for notifications, not for journaling, as noted in the problem statement. The solution is to place the task in the journal as a LATER task and block reference, which can be marked as 'DONE'. To do this, open a block in the right sidebar, drag the bullet point into the journal, and after completing the task, click the repeat-task checkbox followed by the LATER task checkbox. By following this process, the repeat task can be recorded and kept in the journal for future reference.
 
 ### `Copy block reference and embed`
 
-- [Problem] no link in embed
-
-- [Solution] insert block reference and embed together
-
-- [Usage] Copy to clipboard
-
-- [Result] Enables access to reference source
+- If you encounter the problem of no link in the embed, the solution is to insert block reference and embed together. To use this feature, simply copy to clipboard. And Paste. By doing so, you will be able to access the reference source easily.
 
 ### `Make to next line blank`
 
-- [Problem] For blocks with content, line breaks can be annoying.
-
-- [Solution] Select in context menu and work
-
-- [Usage] Open context menu at the bullet for above block
-
-- [Result] Create a line break without breaking outlines
+- When working with blocks that contain content, line breaks can often be a source of annoyance. Fortunately, there is a solution! Simply select the block in question from the context menu, and then proceed to work as needed. To do this, open the context menu located at the bullet for the block above. This will allow you to create a line break without disrupting the overall outline of the content.
 
 ## Page context menu (Right click on page title)
 
