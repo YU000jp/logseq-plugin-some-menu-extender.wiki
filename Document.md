@@ -1,6 +1,6 @@
 ## Table of Features
 
-- Confirm on dialog
+- Confirmation dialogue
     1. [Auto link title (Paste URL)](#auto-link-title-paste-url)
     1. [Add completed property to DONE task (Mark task as DONE)](#add-completed-property-to-done-task-mark-task-as-done)
 - Block Context menu
@@ -25,7 +25,7 @@
 - [Command Pallet](#command-pallet)
     1. `select blocks to calculate`
 
-## Confirm on dialog
+## Confirmation dialogue
 
 ### Auto link title (Paste URL)
 
