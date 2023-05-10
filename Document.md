@@ -22,6 +22,8 @@
         1. `create child page (for hierarchy)`
 - [Slash command](#slash-command)
     1. `create pdf link (online)`
+- [Command Pallet](#command-pallet)
+    1. `select blocks to calculate`
 
 ## Confirm on dialog
 
@@ -109,3 +111,8 @@
 
 - Create a Markdown link for online PDF
 
+## Command Pallet
+
+### `select blocks to calculate`
+
+- Sum the values of the selected blocks and append it to the next block at the end.
