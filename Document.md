@@ -45,7 +45,7 @@
 
 ### `repeat-task as LATER`
 
-- Repeating tasks are meant for notifications, not for journaling, as noted in the problem statement. The solution is to place the task in the journal as a LATER task and block reference, which can be marked as 'DONE'. To do this, open a block in the right sidebar, drag the bullet point into the journal, and after completing the task, click the repeat-task checkbox followed by the LATER task checkbox. By following this process, the repeat task can be recorded and kept in the journal for future reference.
+- Repeating tasks are meant for notifications, not for journaling. The solution is to place the task in the journal as a LATER task and block reference, which can be marked as 'DONE'. To do this, open a block in the right sidebar, drag the bullet point into the journal, and after completing the task, click the repeat-task checkbox followed by the LATER task checkbox. By following this process, the repeat task can be recorded and kept in the journal for future reference.
 
 ### `Copy block reference and embed`
 
