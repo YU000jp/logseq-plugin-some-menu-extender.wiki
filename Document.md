@@ -1,8 +1,8 @@
 ## Table of Features
 
 - Confirmation dialogue
-    1. [Automatic link title feature (Paste URL)](#automatic-link-title-feature-paste-url)
-    1. [Add completed property to the DONE task (Mark task as DONE)](#add-completed-property-to-the-done-task-mark-task-as-done)
+    1. [Automatic link title feature (Paste URL)](#automatic-link-title-feature)
+    1. [Add completed property to the DONE task (Mark task as DONE)](#add-completed-property-to-the-done-task)
 - Block Context menu option
     1. For repeat-task
         1. `repeat-task as LATER`
@@ -27,15 +27,21 @@
 
 ## Confirmation dialogue
 
-### Automatic link title feature (Paste URL)
+### Automatic link title feature
+
+> Paste the URL on the editing block
 
 - Existing auto plugins often perform unnecessary conversions and may result in garbled characters. To address this issue, our solution is to confirm with the user through a dialog before making any changes. To use this feature, simply paste the URL and a dialog will appear, allowing you to edit the title if necessary.
 
-### Add completed property to the DONE task (Mark task as `DONE`)
+### Add completed property to the DONE task
+
+> Mark the task as `DONE`
 
 - Logseq has a problem where it does not record the DONE date. To address this issue, a solution is to add a completed property to the block after the task is completed. To use this solution, simply click on the dialog box that appears after completing a task, which will prompt you to add a completed property. You can edit the date if necessary. The completed property date will act as a link, allowing you to view completed tasks in the Journal Linked References.
 
-## Block context menu option (Right click on bullet)
+## Block context menu option
+
+> Right click on the bullet for the block
 
 ### `repeat-task as LATER`
 
