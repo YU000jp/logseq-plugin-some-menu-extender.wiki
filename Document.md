@@ -37,7 +37,7 @@
 
 > Mark the task as `DONE`
 
-- Logseq has a problem where it does not record the DONE date. To address this issue, a solution is to add a completed property to the block after the task is completed. To use this solution, simply click on the dialog box that appears after completing a task, which will prompt you to add a completed property. You can edit the date if necessary. The completed property date will act as a link, allowing you to view completed tasks in the Journal Linked References.
+- Logseq has a problem where it does not record the `DONE` date. To address this issue, a solution is to add a `completed` property to the block after the task is completed. To use this solution, simply click on the dialog box that appears after completing a task, which will prompt you to add a `completed` property. You can edit the date if necessary. The `completed` property date will act as a link, allowing you to view completed tasks in the Journal Linked References.
 
 ## Block context menu option
 
@@ -47,7 +47,7 @@
 
 > Use to journaling
 
-- Repeating tasks are meant for notifications, not for journaling. The solution is to place the task in the journal as a LATER task and block reference, which can be marked as 'DONE'. To do this, open a block in the right sidebar, drag the bullet point into the journal, and after completing the task, click the repeat-task checkbox followed by the LATER task checkbox. By following this process, the repeat task can be recorded and kept in the journal for future reference.
+- Repeating tasks are meant for notifications, not for journaling. The solution is to place the task in the journal as a `LATER` task and block reference, which can be marked as `DONE`. To do this, open a block in the right sidebar, drag the bullet point into the journal, and after completing the task, click the repeat-task checkbox followed by the `LATER` task checkbox. By following this process, the repeat task can be recorded and kept in the journal for future reference.
 
 ### `Copy block reference and embed`
 
