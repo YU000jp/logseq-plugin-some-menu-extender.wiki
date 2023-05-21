@@ -25,6 +25,8 @@
 - [Command Pallet option](#command-pallet-option)
     1. `select blocks to calculate`
 
+---
+
 ## Confirmation dialogue
 
 ### Automatic link title feature
@@ -38,6 +40,8 @@
 > Mark the task as `DONE`
 
 - Logseq has a problem where it does not record the `DONE` date. To address this issue, a solution is to add a `completed` property to the block after the task is completed. To use this solution, simply click on the dialog box that appears after completing a task, which will prompt you to add a `completed` property. You can edit the date if necessary. The `completed` property date will act as a link, allowing you to view completed tasks in the Journal Linked References.
+
+---
 
 ## Block context menu option
 
@@ -56,6 +60,8 @@
 ### `Make to next line blank`
 
 - When working with blocks that contain content, line breaks can often be a source of annoyance. Fortunately, there is a solution! Simply select the block in question from the context menu, and then proceed to work as needed. To do this, open the context menu located at the bullet for the block above. This will allow you to create a line break without disrupting the overall outline of the content.
+
+---
 
 ## Page context menu option (Right click on page title)
 
@@ -79,11 +85,15 @@
 
 #### `🧒 create child page (for hierarchy)`
 
+---
+
 ## Slash command option
 
 ### `create pdf link (online)`
 
 - Create a Markdown link for online PDF
+
+---
 
 ## Command Pallet option
 
