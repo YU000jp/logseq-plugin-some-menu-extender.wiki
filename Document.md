@@ -6,7 +6,7 @@
     1. For Outlines
         1. `Copy block reference and embed`
         1. `Make to next line blank`
-- [Command Pallet option](#command-pallet-option)
+- Command Pallet option
     1. `select blocks to calculate`
 
 ---
