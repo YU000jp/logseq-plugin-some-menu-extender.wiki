@@ -5,7 +5,7 @@
         1. `repeat-task as LATER`
     1. For Outlines
         1. `Copy block reference and embed`
-        1. `Make to next line blank`
+        1. ~~`Make to next line blank`~~
 - Command Pallet option
     1. `select blocks to calculate`
 
@@ -24,10 +24,6 @@
 ### `Copy block reference and embed`
 
 - If you encounter the problem of no link in the embed, the solution is to insert block reference and embed together. To use this feature, simply copy to clipboard. And Paste. By doing so, you will be able to access the reference source easily.
-
-### `Make to next line blank`
-
-- When working with blocks that contain content, line breaks can often be a source of annoyance. Fortunately, there is a solution! Simply select the block in question from the context menu, and then proceed to work as needed. To do this, open the context menu located at the bullet for the block above. This will allow you to create a line break without disrupting the overall outline of the content.
 
 ## Command Pallet option
 
