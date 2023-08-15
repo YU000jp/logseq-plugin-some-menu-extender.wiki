@@ -22,7 +22,7 @@
 
 ### `📋 Copy page title as a link` [#49](https://github.com/YU000jp/logseq-plugin-some-menu-extender/issues/49) 🆕
 
-- copy the link text to clipboard
+- Copy the link text to clipboard
 
 ## Command Pallet menu item
 
