@@ -21,8 +21,7 @@
 
 ### Command Pallet menu item `select blocks to calculate` > [#39](https://github.com/YU000jp/logseq-plugin-some-menu-extender/issues/39#issuecomment-1606044710)
 
-- Sum the values of the selected blocks and append it to the next block at the end.
-- This is a program that performs addition between blocks containing only numbers.
+- Sum the values of the selected blocks and append it to the next block at the end. This is a program that performs addition between blocks containing only numbers.
 > First, select the first block and press the Esc key, then use the Ctrl key to select each subsequent block. Please move the block with the total value to any desired location by dragging it with the mouse.
 
   ![SUM](https://github.com/YU000jp/logseq-plugin-some-menu-extender/assets/111847207/ee09c4a9-933d-4fea-9f5b-a655669ef67d)
