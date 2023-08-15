@@ -45,8 +45,16 @@
 
   ![newChildPage](https://github.com/YU000jp/logseq-plugin-quickly-para-method/assets/111847207/6c31e0be-cae1-45c1-85c5-93e61b118735)
 
-## Page bar item 🆕
+## Page bar item
 
-### Show the page info when click 📋 icon on the right of page title
+### Page Date Notifier [#48](https://github.com/YU000jp/logseq-plugin-some-menu-extender/issues/48) 🆕
 
-![image](https://github.com/YU000jp/logseq-plugin-some-menu-extender/assets/111847207/373990ba-ef3d-46aa-9b47-0b8b6ee29261)
+![image](https://github.com/YU000jp/logseq-plugin-some-menu-extender/assets/111847207/1c787ee1-705e-45a3-b5e5-cab17bced6fc)
+
+#### Type: table
+
+- Show created-at and updated-at each page.
+
+####  Type: button
+
+- Show the page info when click 📋 icon on the right of page title.
