@@ -1,8 +1,12 @@
-## Use legacy date format links [#50](https://github.com/YU000jp/logseq-plugin-some-menu-extender/issues/50)
+---
+
+# Use legacy date format links [#50](https://github.com/YU000jp/logseq-plugin-some-menu-extender/issues/50)
 
 - Support links by legacy date format. Enabling the use of expired links due to changes in user date formatting.
 
-## Page bar item
+---
+
+# Page bar item
 
 ### Page Date Notifier [#48](https://github.com/YU000jp/logseq-plugin-some-menu-extender/issues/48) 🆕
 
@@ -16,7 +20,9 @@
 
 - Show the page info when click 📋 icon on the right of page title.
 
-## In dropdown menu of 'create'
+---
+
+# In dropdown menu of 'create'
 
 ### `Create new child page` shortcut [#16](https://github.com/YU000jp/logseq-plugin-quickly-para-method/issues/16) 🆕
 
@@ -24,13 +30,17 @@
 
   ![newChildPage](https://github.com/YU000jp/logseq-plugin-quickly-para-method/assets/111847207/6c31e0be-cae1-45c1-85c5-93e61b118735)
 
-## Slash command item
+---
+
+# Slash command item
 
 ### `Current page title as a link` [#46](https://github.com/YU000jp/logseq-plugin-some-menu-extender/issues/46) 🆕
 
 - To current block
 
-## Block (bullet) context menu item
+---
+
+# Block (bullet) context menu item
 
 ### `repeat-task as LATER`
 
@@ -44,13 +54,17 @@
 
 - If you encounter the problem of no link in the embed, the solution is to insert block reference and embed together. To use this feature, simply copy to clipboard. And Paste. By doing so, you will be able to access the reference source easily.
 
-## Page (title) menu item
+---
+
+# Page (title) menu item
 
 ### `📋 Copy page title as a link` [#49](https://github.com/YU000jp/logseq-plugin-some-menu-extender/issues/49) 🆕
 
 - Copy the link text to clipboard
 
-## Command Pallet menu item
+---
+
+# Command Pallet menu item
 
 ### Shortcut `Ctrl+Shift+Enter`: `Rotate the task workflow state` > [41](https://github.com/YU000jp/logseq-plugin-some-menu-extender/issues/41)
 
