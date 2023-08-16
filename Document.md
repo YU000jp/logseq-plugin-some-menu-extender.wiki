@@ -14,7 +14,7 @@
 
 #### Type: table
 
-- Show created-at and updated-at each page.
+- Show created-at and updated-at each page. (date and time)
 
 ####  Type: button
 
