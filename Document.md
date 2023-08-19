@@ -1,8 +1,3 @@
----
-
-# Use legacy date format links [#50](https://github.com/YU000jp/logseq-plugin-some-menu-extender/issues/50)
-
-- Support links by legacy date format. Enabling the use of expired links due to changes in user date formatting.
 
 ---
 
