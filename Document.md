@@ -17,16 +17,6 @@
 
 ---
 
-# In dropdown menu of 'create'
-
-### `Create new child page` shortcut [#16](https://github.com/YU000jp/logseq-plugin-quickly-para-method/issues/16) 🆕
-
-- Add a button to create a child page in the dropdown menu
-
-  ![newChildPage](https://github.com/YU000jp/logseq-plugin-quickly-para-method/assets/111847207/6c31e0be-cae1-45c1-85c5-93e61b118735)
-
----
-
 # Slash command item
 
 ### `Current page title as a link` [#46](https://github.com/YU000jp/logseq-plugin-some-menu-extender/issues/46) 🆕
