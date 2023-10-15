@@ -22,6 +22,7 @@
 ### `Current page title as a link` [#46](https://github.com/YU000jp/logseq-plugin-some-menu-extender/issues/46) 🆕
 
 - To current block
+> like `[[Page title]]`
 
 ---
 
