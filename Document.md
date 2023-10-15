@@ -1,7 +1,8 @@
+> To use these features, enable them from the plugin settings.
 
 ---
 
-# Page bar item
+## Page bar item
 
 ### Page Date Notifier [#48](https://github.com/YU000jp/logseq-plugin-some-menu-extender/issues/48) 🆕
 
@@ -17,7 +18,7 @@
 
 ---
 
-# Slash command item
+## Slash command item
 
 ### `Current page title as a link` [#46](https://github.com/YU000jp/logseq-plugin-some-menu-extender/issues/46) 🆕
 
@@ -26,7 +27,7 @@
 
 ---
 
-# Block (bullet) context menu item
+## Block (bullet) context menu item
 
 ### `repeat-task as LATER`
 
@@ -38,7 +39,7 @@
 
 ---
 
-# Page (title) menu item
+## Page (title) menu item
 
 ### `📋 Copy page title as a link` [#49](https://github.com/YU000jp/logseq-plugin-some-menu-extender/issues/49) 🆕
 
@@ -46,7 +47,7 @@
 
 ---
 
-# Command Pallet menu item
+## Command Pallet menu item
 
 ### Rotate the task workflow state [41](https://github.com/YU000jp/logseq-plugin-some-menu-extender/issues/41)
 
