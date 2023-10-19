@@ -1,4 +1,4 @@
-> To use these features, enable them from the plugin settings.
+> Many items are turned off by default. To use these features, enable them from the plugin settings. After changing the settings, they will not take effect immediately. Please turn off the plug-in and then turn it on again, or restart Logseq.
 
 ---
 
