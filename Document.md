@@ -39,14 +39,6 @@
 
 ---
 
-## Page (title) menu
-
-### `📋 Copy page title as a link` item [#49](https://github.com/YU000jp/logseq-plugin-some-menu-extender/issues/49) 🆕
-
-- Copy the link text to clipboard
-
----
-
 ## Command Pallet menu
 
 ### `Move task state to next` item [41](https://github.com/YU000jp/logseq-plugin-some-menu-extender/issues/41)
