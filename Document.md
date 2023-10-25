@@ -32,10 +32,6 @@
 ### `repeat-task as LATER` item
 
 - For repeat-task and journaling. Repeating tasks are meant for notifications, not for journaling. The solution is to place the task in the journal as a `LATER` task and block reference, which can be marked as `DONE`. To do this, open a block in the right sidebar, drag the bullet point into the journal, and after completing the task, click the repeat-task checkbox followed by the `LATER` task checkbox. By following this process, the repeat task can be recorded and kept in the journal for future reference.
- 
-### `Copy block reference and embed` item
-
-- For Outlines. If encounter the problem of no link in the embed, the solution is to insert block reference and embed together. To use this feature, simply copy to clipboard. And Paste. By doing so, you will be able to access the reference source easily.
 
 ---
 
