@@ -18,15 +18,6 @@
 
 ---
 
-## Slash command
-
-### `Current page title as a link` item [#46](https://github.com/YU000jp/logseq-plugin-some-menu-extender/issues/46) 🆕
-
-- To current block
-> like `[[Page title]]`
-
----
-
 ## Block (bullet) context menu
 
 ### `repeat-task as LATER` item
