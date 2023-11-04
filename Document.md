@@ -2,22 +2,6 @@
 
 ---
 
-## Page bar
-
-### Page Date Notifier feature [#48](https://github.com/YU000jp/logseq-plugin-some-menu-extender/issues/48) 🆕
-
-  ![image](https://github.com/YU000jp/logseq-plugin-some-menu-extender/assets/111847207/1c787ee1-705e-45a3-b5e5-cab17bced6fc)
-
-#### Type: table
-
-- Show created-at and updated-at each page. (date and time)
-
-####  Type: button
-
-- Show the page info when click 📋 icon on the right of page title.
-
----
-
 ## Block (bullet) context menu
 
 ### `repeat-task as LATER` item
