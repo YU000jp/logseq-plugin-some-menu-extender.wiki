@@ -2,25 +2,19 @@
 
 ---
 
-## Block (bullet) context menu
+### Repeat-task as LATER
 
-### `repeat-task as LATER` item
+> Bullet context menu item
 
-- For repeat-task and journaling. Repeating tasks are meant for notifications, not for journaling. The solution is to place the task in the journal as a `LATER` task and block reference, which can be marked as `DONE`. To do this, open a block in the right sidebar, drag the bullet point into the journal, and after completing the task, click the repeat-task checkbox followed by the `LATER` task checkbox. By following this process, the repeat task can be recorded and kept in the journal for future reference.
+- For repeat-task and journaling.
+- Repeating tasks are meant for notifications, not for journaling on Logseq.
+- The solution is to place the task in the journal as a `LATER` task and block reference, which can be marked as `DONE`.
+- To do this, open a block in the right sidebar, drag the bullet point into the journal, and after completing the task, click the repeat-task checkbox followed by the `LATER` task checkbox.
+- By following this process, the repeat task can be recorded and kept in the journal for future reference.
 
 ---
 
-## Command Pallet menu
-
-### `Move task state to next` item [41](https://github.com/YU000jp/logseq-plugin-some-menu-extender/issues/41)
-
-> A lite version of [Custom Workflow plugin](https://github.com/sawhney17/logseq-custom-workflow-plugin) (Some bug fixes.)
-- Shortcut `Ctrl+Shift+Enter`
-
-### `select blocks to calculate` item [#39](https://github.com/YU000jp/logseq-plugin-some-menu-extender/issues/39#issuecomment-1606044710)
-
-- Sum the values of the selected blocks and append it to the next block at the end. This is a program that performs addition between blocks containing only numbers.
-> First, select the first block and press the Esc key, then use the Ctrl key to select each subsequent block. Please move the block with the total value to any desired location by dragging it with the mouse.
-
-  ![SUM](https://github.com/YU000jp/logseq-plugin-some-menu-extender/assets/111847207/ee09c4a9-933d-4fea-9f5b-a655669ef67d)
-
+### Move Task State To Next (Shortcut key)
+> Command Pallet menu item
+- A lite version of [Custom Workflow plugin](https://github.com/sawhney17/logseq-custom-workflow-plugin) (Some bug fixes.)
+- Default shortcut key: `Ctrl+Shift+Enter`(Windows) or `Cmd+Shift+Enter`(Mac)
